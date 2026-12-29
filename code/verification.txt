@@ -1,0 +1,21 @@
+independent_13428 13428 1.4063960019547683 1.3611711456115996 repeated mask rejected
+independent 19940 1.4063960019547683 1.2874750063895528 repeated mask rejected
+shift_13428 13428 1.4104143601861094 1.3643219084046694 repeated mask rejected
+shift 19940 1.4104143601861094 1.2911636313543813 repeated mask rejected
+set group design case count amp amp17 PG DM_PG
+clean all ind clean 480 480 480 479 480
+clean all shift clean 480 480 480 480 480
+fresh 10 half 10 48 0.454522 0.310467 0.30495 0.305306
+fresh 10 half clean 48 48 48 48 48
+fresh 10 half spikes 48 48 48 0 0
+fresh 10 ind 10 48 0.44917 0.30939 0.312471 0.310693
+fresh 10 ind clean 48 48 48 48 48
+fresh 10 ind spikes 48 48 48 0 0
+fresh 30 half clean 48 48 48 48 48
+fresh 30 ind clean 48 48 48 48 48
+fresh 40 half clean 48 48 12 24 48
+fresh 40 ind clean 48 45 14 23 48
+poisson all ind 10 144 0.440912 0.301169 0.297932 0.29911
+poisson all ind 100 144 0.073684 0.068183 0.067239 0.067038
+poisson all shift 10 144 0.442492 0.304465 0.303691 0.30414
+poisson all shift 100 144 0.074797 0.069043 0.06824 0.068342
